@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Video Detector</h1>
+      <button id="refreshBtn" class="refresh-btn">🔄 Refresh</button>
+    </div>
+    
+    <div id="downloadStatus" class="download-status" style="display: none;">
+      <div class="status-header">
+        <span class="status-title">Active Downloads</span>
+        <button id="clearStatus" class="clear-btn">✕</button>
+      </div>
+      <div id="downloadList" class="download-list"></div>
+    </div>
+    
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="videos">Videos (<span id="videoCount">0</span>)</button>
+      <button class="tab-btn" data-tab="iframes">iFrames (<span id="iframeCount">0</span>)</button>
+    </div>
+
+    <div id="videosTab" class="tab-content active">
+      <div id="videoList" class="list"></div>
+      <div id="noVideos" class="empty-state">No videos detected</div>
+    </div>
+
+    <div id="iframesTab" class="tab-content">
+      <div id="iframeList" class="list"></div>
+      <div id="noIframes" class="empty-state">No iframes detected</div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
